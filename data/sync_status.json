@@ -1,7 +1,7 @@
 {
-  "last_sync_timestamp": "2026-12-09T20:33:08.663947+00:00",
+  "last_sync_timestamp": "2026-12-10T22:21:42.545579+00:00",
   "status": "success",
-  "orders_checked": 3,
-  "orders_synced": 3,
-  "since_date": "2026-10-26"
+  "orders_checked": 2,
+  "orders_synced": 2,
+  "since_date": "2026-11-09"
 }

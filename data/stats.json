@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T02:10:34.480726+00:00",
-  "last_sync_timestamp": "2026-12-16T02:10:34.480726+00:00",
-  "total_orders": 10856,
+  "generated_at": "2026-12-16T16:59:59.160297+00:00",
+  "last_sync_timestamp": "2026-12-16T16:59:59.160297+00:00",
+  "total_orders": 10857,
   "sentiment_breakdown": {
-    "Constitutional Fidelity": 2173,
+    "Constitutional Fidelity": 2174,
     "Constitutional Friction / Overreach": 232,
     "Constitutional Neutral": 8451
   },
@@ -88,9 +88,9 @@
     },
     {
       "president": "Donald Trump",
-      "total_orders": 213,
-      "avg_word_count": 1257.0,
-      "avg_sentiment": 0.596
+      "total_orders": 214,
+      "avg_word_count": 1256.0,
+      "avg_sentiment": 0.595
     },
     {
       "president": "Grover Cleveland",
@@ -263,6 +263,17 @@
   ],
   "recent_orders": [
     {
+      "id": "fr-2026-25680",
+      "eo_number": 14443,
+      "title": "Establishing the National Compact To Defeat Violent Crime",
+      "president_name": "Donald Trump",
+      "signing_date": "2026-12-10",
+      "word_count": 1036,
+      "reading_time_minutes": 5,
+      "sentiment_valence": "Constitutional Fidelity",
+      "sentiment_compound": 0.52
+    },
+    {
       "id": "fr-2026-25588",
       "eo_number": 14442,
       "title": "Protecting Americans From Foreign Extremism",
@@ -360,17 +371,6 @@
       "reading_time_minutes": 4,
       "sentiment_valence": "Constitutional Fidelity",
       "sentiment_compound": 0.6
-    },
-    {
-      "id": "fr-2026-20320",
-      "eo_number": 14433,
-      "title": "Eliminating Disease-Carrying Pests and Restoring Enjoyment of the Great Outdoors",
-      "president_name": "Donald Trump",
-      "signing_date": "2026-09-29",
-      "word_count": 1201,
-      "reading_time_minutes": 6,
-      "sentiment_valence": "Constitutional Fidelity",
-      "sentiment_compound": 0.52
     }
   ]
 }

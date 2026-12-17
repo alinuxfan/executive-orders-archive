@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T23:56:08.657234+00:00",
-  "last_sync_timestamp": "2026-12-16T23:56:08.657234+00:00",
-  "total_orders": 10857,
+  "generated_at": "2026-12-17T12:48:24.659355+00:00",
+  "last_sync_timestamp": "2026-12-17T12:48:24.659355+00:00",
+  "total_orders": 10858,
   "sentiment_breakdown": {
-    "Constitutional Fidelity": 2174,
+    "Constitutional Fidelity": 2175,
     "Constitutional Friction / Overreach": 232,
     "Constitutional Neutral": 8451
   },
@@ -81,16 +81,16 @@
       "avg_sentiment": 0.585
     },
     {
+      "president": "Donald Trump",
+      "total_orders": 215,
+      "avg_word_count": 1252.0,
+      "avg_sentiment": 0.595
+    },
+    {
       "president": "John F. Kennedy",
       "total_orders": 214,
       "avg_word_count": 747.0,
       "avg_sentiment": 0.023
-    },
-    {
-      "president": "Donald Trump",
-      "total_orders": 214,
-      "avg_word_count": 1256.0,
-      "avg_sentiment": 0.595
     },
     {
       "president": "Grover Cleveland",
@@ -263,6 +263,17 @@
   ],
   "recent_orders": [
     {
+      "id": "fr-2026-25792",
+      "eo_number": 14444,
+      "title": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
+      "president_name": "Donald Trump",
+      "signing_date": "2026-12-11",
+      "word_count": 353,
+      "reading_time_minutes": 2,
+      "sentiment_valence": "Constitutional Fidelity",
+      "sentiment_compound": 0.52
+    },
+    {
       "id": "fr-2026-25680",
       "eo_number": 14443,
       "title": "Establishing the National Compact To Defeat Violent Crime",
@@ -358,17 +369,6 @@
       "signing_date": "2026-10-05",
       "word_count": 913,
       "reading_time_minutes": 5,
-      "sentiment_valence": "Constitutional Fidelity",
-      "sentiment_compound": 0.6
-    },
-    {
-      "id": "fr-2026-20321",
-      "eo_number": 14434,
-      "title": "Inaugurating the Era of Super Intelligence",
-      "president_name": "Donald Trump",
-      "signing_date": "2026-09-29",
-      "word_count": 723,
-      "reading_time_minutes": 4,
       "sentiment_valence": "Constitutional Fidelity",
       "sentiment_compound": 0.6
     }
